@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Data Devourer: practical kits for DevOps, SRE and security engineers</title>
+<title>Data Devourer: study and career kits for DevOps, SRE and security engineers</title>
 <meta name="claude:search" content="A product page for Data Devourer, a small maker of study and career kits for DevOps, SRE and security engineers. Visitors download free samples and follow links to buy each kit on Gumroad. Dark navy storefront with cover images, prices and bundle deals, like an indie digital product shop.">
 <meta name="description" content="Interview playbook, job hunt kit, incident response kit, Kubernetes break-fix labs and a Security+ SY0-801 practice pack. Every kit has a free sample.">
-<meta property="og:title" content="Data Devourer: practical kits for DevOps, SRE and security engineers">
+<meta property="og:title" content="Data Devourer: study and career kits for DevOps, SRE and security engineers">
 <meta property="og:description" content="Every kit has a free sample. Interview prep, job hunt, incident response, Kubernetes labs and Security+ practice.">
 <meta property="og:image" content="assets/og.png">
 <meta property="og:type" content="website">
@@ -72,10 +72,10 @@ h2{font-size:clamp(28px,3.6vw,38px);font-weight:900}
 .card li{margin:2px 0}
 .card .act{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
 .card .act .btn{flex:1 1 150px}
-.note{font-size:13px}
+.note,.fmt{font-size:13px}.fmt{color:var(--mute)}
 .holds{font-size:15px;color:var(--ink)!important}
 .price b{font:900 28px Lato,sans-serif;color:var(--ink)}
-.price s{color:var(--mute);margin-left:6px}
+.price span{color:var(--mute);margin-left:6px}
 .book{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:center}
 @media(max-width:600px){.book{grid-template-columns:minmax(0,1fr)}.book img{max-width:180px}}
 .book img{width:100%;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.5)}
@@ -88,15 +88,14 @@ footer p{margin:6px 0}
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top"><i></i>Data Devourer</a>
-  <div class="links"><a class="k" href="#free">Free samples</a><a href="#kits">Kits</a><a href="#bundles">Bundles</a><a href="#book">Book</a></div>
+  <div class="links"><a class="k" href="#free">Free samples</a><a href="#kits">Kits</a><a href="#bundles">Bundles</a><a href="#about">About</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
   <div>
-    <h1>Practical kits for DevOps, SRE and security engineers</h1>
-    <p>Interview prep, job hunting, incident response, hands-on Kubernetes labs and Security+ practice. Every kit has a free sample, so you can see the quality before you pay anything.</p>
+    <h1>Study and career kits for DevOps, SRE and security engineers</h1>
+    <p>Interview prep, job search templates, incident runbooks, Kubernetes troubleshooting labs and Security+ practice questions. Every kit has a free sample. Read it first, and buy the full kit only if it helps.</p>
     <div class="row"><a class="btn pri" href="#free">Get the free samples</a><a class="btn" href="#kits">See all kits</a></div>
-    <div class="stats"><div><b>6</b>free downloads</div><div><b>5</b>paid kits from $9</div><div><b>2</b>bundles</div></div>
   </div>
   <div class="stack" aria-hidden="true">
     <img src="assets/labs.webp" alt="" width="960" height="540">
@@ -106,67 +105,67 @@ footer p{margin:6px 0}
 </div></header>
 
 <section id="free" class="alt"><div class="wrap">
-  <h2>Start free</h2>
-  <p class="lead">Download any of these at no cost. Each sample is a real slice of the full kit, not a teaser page.</p>
-  <div class="frees"><a class="free" href="https://broklishy.gumroad.com/l/devops-cheat-sheets"><span class="fn">DevOps Cheat Sheet Pack</span><span class="fl">The full pack, free</span><span class="fa">Download free</span></a><a class="free" href="https://broklishy.gumroad.com/l/devops-sre-interview-playbook-free-sample"><span class="fn">DevOps &amp; SRE Interview Playbook</span><span class="fl">20 questions + 1 Kubernetes drill</span><span class="fa">Download free</span></a><a class="free" href="https://broklishy.gumroad.com/l/devops-job-hunt-kit-free-sample"><span class="fn">DevOps Job Hunt Kit</span><span class="fl">24 resume lines + 3 messages</span><span class="fa">Download free</span></a><a class="free" href="https://broklishy.gumroad.com/l/sre-incident-response-kit-free-sample"><span class="fn">SRE Incident Response Kit</span><span class="fl">Severity matrix, checklists, status page templates</span><span class="fa">Download free</span></a><a class="free" href="https://broklishy.gumroad.com/l/k8s-break-fix-labs-free-sample"><span class="fn">Kubernetes Break-Fix Labs</span><span class="fl">3 complete labs</span><span class="fa">Download free</span></a><a class="free" href="https://broklishy.gumroad.com/l/security-plus-sy0-801-practice-pack-free-sample"><span class="fn">Security+ SY0-801 Practice Pack</span><span class="fl">25 questions with explanations</span><span class="fa">Download free</span></a></div>
+  <h2>Free samples</h2>
+  <p class="lead">Each sample is pages taken from the full kit, so what you read is what you get. Gumroad asks for an email to send the file; enter $0 as the price.</p>
+  <div class="frees"><a class="free" href="https://broklishy.gumroad.com/l/devops-cheat-sheets"><span class="fn">DevOps Cheat Sheet Pack</span><span class="fl">kubectl and Terraform on four printable pages.</span><span class="fa">Get it free</span></a><a class="free" href="https://broklishy.gumroad.com/l/devops-sre-interview-playbook-free-sample"><span class="fn">DevOps &amp; SRE Interview Playbook</span><span class="fl">20 questions and 1 Kubernetes drill</span><span class="fa">Get it free</span></a><a class="free" href="https://broklishy.gumroad.com/l/devops-job-hunt-kit-free-sample"><span class="fn">DevOps Job Hunt Kit</span><span class="fl">24 resume lines and 3 messages</span><span class="fa">Get it free</span></a><a class="free" href="https://broklishy.gumroad.com/l/sre-incident-response-kit-free-sample"><span class="fn">SRE Incident Response Kit</span><span class="fl">Severity matrix, checklists, status page templates</span><span class="fa">Get it free</span></a><a class="free" href="https://broklishy.gumroad.com/l/k8s-break-fix-labs-free-sample"><span class="fn">Kubernetes Break-Fix Labs</span><span class="fl">3 complete labs</span><span class="fa">Get it free</span></a><a class="free" href="https://broklishy.gumroad.com/l/security-plus-sy0-801-practice-pack-free-sample"><span class="fn">Security+ SY0-801 Practice Pack</span><span class="fl">25 questions with explanations</span><span class="fa">Get it free</span></a></div>
 </div></section>
 
 <section id="kits"><div class="wrap">
   <h2>The kits</h2>
-  <p class="lead">One-time purchase, instant download through Gumroad. Try the free sample first.</p>
-  <h3 class="gh">Land the job</h3><div class="grid"><article class="card">
+  <p class="lead">One-time price, no subscription. Payment and download go through Gumroad, and the files are yours to keep.</p>
+  <h3 class="gh">Job search and interviews</h3><div class="grid"><article class="card">
   <img src="assets/playbook.webp" alt="DevOps &amp; SRE Interview Playbook cover" width="960" height="540" loading="lazy">
   <div class="body">
     <h3>DevOps &amp; SRE Interview Playbook</h3>
     <p>150 interview questions with model answers you can say out loud, and the follow-up an interviewer asks next.</p>
-    <ul><li>150 questions, Junior to Senior</li><li>12 Kubernetes troubleshooting drills</li><li>30-day study plan, 65-page PDF</li></ul>
+    <ul><li>150 questions, Junior to Senior</li><li>12 Kubernetes troubleshooting drills</li><li>30-day study plan</li></ul><p class="fmt">65-page PDF</p>
     <div class="act">
       <a class="btn pri" href="https://broklishy.gumroad.com/l/devops-sre-interview-playbook-free-sample">Try the free sample</a>
-      <a class="btn" href="https://broklishy.gumroad.com/l/devops-sre-interview-playbook">Buy for $12</a>
+      <a class="btn" href="https://broklishy.gumroad.com/l/devops-sre-interview-playbook">Buy, $12</a>
     </div>
   </div>
 </article><article class="card">
   <img src="assets/jobhunt.webp" alt="DevOps Job Hunt Kit cover" width="960" height="540" loading="lazy">
   <div class="body">
     <h3>DevOps Job Hunt Kit</h3>
-    <p>Resume lines with real numbers, LinkedIn templates and referral messages, written for DevOps, SRE and platform roles.</p>
-    <ul><li>180 resume lines in 12 areas</li><li>18 recruiter and referral messages</li><li>Word resume template + job tracker</li></ul>
+    <p>Resume lines with real numbers, LinkedIn templates and referral messages, for DevOps, SRE and platform roles only.</p>
+    <ul><li>180 resume lines in 12 areas</li><li>18 recruiter and referral messages</li><li>Word resume template and job tracker</li></ul><p class="fmt">PDF, Word template, Excel tracker</p>
     <div class="act">
       <a class="btn pri" href="https://broklishy.gumroad.com/l/devops-job-hunt-kit-free-sample">Try the free sample</a>
-      <a class="btn" href="https://broklishy.gumroad.com/l/devops-job-hunt-kit">Buy for $9</a>
+      <a class="btn" href="https://broklishy.gumroad.com/l/devops-job-hunt-kit">Buy, $9</a>
     </div>
   </div>
-</article></div><h3 class="gh">Run production</h3><div class="grid"><article class="card">
+</article></div><h3 class="gh">On-call and Kubernetes</h3><div class="grid"><article class="card">
   <img src="assets/incident.webp" alt="SRE Incident Response Kit cover" width="960" height="540" loading="lazy">
   <div class="body">
     <h3>SRE Incident Response Kit</h3>
-    <p>A ready incident process for on-call engineers: who leads, what to check first and what to tell customers.</p>
-    <ul><li>24 incident message templates</li><li>12 first-15-minute playbooks</li><li>Postmortem template + SLO workbook</li></ul>
+    <p>An incident process you can copy into your team&#x27;s docs: who leads, what to check first, what to tell customers.</p>
+    <ul><li>24 incident message templates</li><li>12 first-15-minute playbooks</li><li>Postmortem template and SLO workbook</li></ul><p class="fmt">45-page PDF, Word, Excel, Markdown files</p>
     <div class="act">
       <a class="btn pri" href="https://broklishy.gumroad.com/l/sre-incident-response-kit-free-sample">Try the free sample</a>
-      <a class="btn" href="https://broklishy.gumroad.com/l/sre-incident-response-kit">Buy for $12</a>
+      <a class="btn" href="https://broklishy.gumroad.com/l/sre-incident-response-kit">Buy, $12</a>
     </div>
   </div>
 </article><article class="card">
   <img src="assets/labs.webp" alt="Kubernetes Break-Fix Labs cover" width="960" height="540" loading="lazy">
   <div class="body">
     <h3>Kubernetes Break-Fix Labs</h3>
-    <p>15 broken clusters to fix on your own laptop. Each lab gives you the ticket and checks your fix automatically.</p>
-    <ul><li>15 labs, 3 hints each</li><li>Automatic checks with one command</li><li>Full solutions + interview notes</li></ul>
+    <p>15 broken clusters to fix on your laptop. Each lab hands you a ticket like a teammate would, then checks your fix.</p>
+    <ul><li>15 labs, 3 hints each</li><li>One command checks your fix</li><li>Full solutions and interview notes</li></ul><p class="fmt">Lab pack and 43-page guide. Runs on kind, k3d, minikube, Docker Desktop or k3s</p>
     <div class="act">
       <a class="btn pri" href="https://broklishy.gumroad.com/l/k8s-break-fix-labs-free-sample">Try the free sample</a>
-      <a class="btn" href="https://broklishy.gumroad.com/l/k8s-break-fix-labs">Buy for $15</a>
+      <a class="btn" href="https://broklishy.gumroad.com/l/k8s-break-fix-labs">Buy, $15</a>
     </div>
   </div>
-</article></div><h3 class="gh">Get certified</h3><div class="grid"><article class="card">
+</article></div><h3 class="gh">Certification</h3><div class="grid"><article class="card">
   <img src="assets/secplus.webp" alt="Security+ SY0-801 Practice Pack cover" width="960" height="540" loading="lazy">
   <div class="body">
     <h3>Security+ SY0-801 Practice Pack</h3>
-    <p>300 original practice questions for the new version 8 exam, with an explanation for every option.</p>
-    <ul><li>2 mock exams of 90 questions</li><li>8 performance-based style exercises</li><li>Score tracker + flashcards</li></ul><p class="note">Unofficial study aid. Not affiliated with or endorsed by CompTIA.</p>
+    <p>300 original questions for the version 8 exam that started on 17 November 2026, with every option explained.</p>
+    <ul><li>2 mock exams of 90 questions</li><li>8 performance-based style exercises</li><li>Score tracker and flashcards</li></ul><p class="fmt">PDF, Excel tracker, CSV flashcards</p><p class="note">Unofficial study aid. Not affiliated with or endorsed by CompTIA.</p>
     <div class="act">
       <a class="btn pri" href="https://broklishy.gumroad.com/l/security-plus-sy0-801-practice-pack-free-sample">Try the free sample</a>
-      <a class="btn" href="https://broklishy.gumroad.com/l/security-plus-sy0-801-practice-pack">Buy for $12</a>
+      <a class="btn" href="https://broklishy.gumroad.com/l/security-plus-sy0-801-practice-pack">Buy, $12</a>
     </div>
   </div>
 </article></div>
@@ -174,23 +173,23 @@ footer p{margin:6px 0}
 
 <section id="bundles" class="alt"><div class="wrap">
   <h2>Bundles</h2>
-  <p class="lead">Need more than one? The bundles cost less than the kits bought one by one.</p>
+  <p class="lead">Two kits or more cost less as a bundle.</p>
   <div class="grid"><article class="card">
   <img src="assets/career-bundle.webp" alt="DevOps Career Bundle cover" width="960" height="540" loading="lazy">
   <div class="body">
     <h3>DevOps Career Bundle</h3>
-    <p>Get the interview, pass it, and handle on-call once you&#x27;re in.</p>
-    <p class="holds">Job Hunt Kit + Interview Playbook + SRE Incident Kit</p>
-    <p class="price"><b>$25</b> <s>$33 bought separately</s></p>
+    <p>For a full job switch: the resume, the interview and the first on-call shifts.</p>
+    <p class="holds">Job Hunt Kit, Interview Playbook and SRE Incident Response Kit</p>
+    <p class="price"><b>$25</b> <span>instead of $33</span></p>
     <div class="act"><a class="btn pri" href="https://broklishy.gumroad.com/l/devops-career-bundle">Get the bundle</a></div>
   </div>
 </article><article class="card">
   <img src="assets/search-bundle.webp" alt="DevOps Job Search Bundle cover" width="960" height="540" loading="lazy">
   <div class="body">
     <h3>DevOps Job Search Bundle</h3>
-    <p>Get the interview, then pass it.</p>
-    <p class="holds">Job Hunt Kit + Interview Playbook</p>
-    <p class="price"><b>$17</b> <s>$21 bought separately</s></p>
+    <p>For the job search itself: the resume and the interview.</p>
+    <p class="holds">Job Hunt Kit and Interview Playbook</p>
+    <p class="price"><b>$17</b> <span>instead of $21</span></p>
     <div class="act"><a class="btn pri" href="https://broklishy.gumroad.com/l/devops-job-search-bundle">Get the bundle</a></div>
   </div>
 </article></div>
@@ -201,9 +200,14 @@ footer p{margin:6px 0}
   <div>
     <span class="soon">Coming soon on Amazon</span>
     <h2>DevOps &amp; SRE Interview Playbook, the book</h2>
-    <p>The interview playbook as a Kindle ebook and a 6x9 paperback. It is in review at Amazon now. Until it's live, the PDF edition and its free sample are on this page.</p>
+    <p>The interview playbook as a Kindle ebook and a 6x9 paperback, under the same title. It isn't on Amazon yet. The PDF edition and its free sample are available now.</p>
     <div class="row"><a class="btn" href="https://broklishy.gumroad.com/l/devops-sre-interview-playbook-free-sample">Read the free sample</a></div>
   </div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+  <h2>About Data Devourer</h2>
+  <p class="lead">Data Devourer makes study and career material for people who run infrastructure. The kits stick to what comes up at work and in interviews, with real commands and current tool versions. The cheat sheets were checked against Kubernetes 1.37 and Terraform 1.17 in December 2026, and every break-fix lab was tested end to end on a k3s cluster.</p>
 </div></section>
 
 <footer><div class="wrap">

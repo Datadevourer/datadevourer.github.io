@@ -1,6 +1,6 @@
 # Data Devourer
 
-Practical kits for DevOps, SRE and security engineers: interview prep, job hunting, incident response, Kubernetes break-fix labs and Security+ SY0-801 practice.
+Study and career kits for DevOps, SRE and security engineers: interview prep, job hunting, incident response, Kubernetes break-fix labs and Security+ SY0-801 practice.
 
 **Every kit has a free sample.** See them all on the product page, or go straight to the store:
 
